@@ -38,8 +38,11 @@
       - perl-devel
       - perl-ExtUtils-Embed
       - perl-Test-Simple
+      - pkgconfig(systemd)
       - redhat-rpm-config
       - rpm-build
+      - selinux-policy
+      - selinux-policy-devel
       - swig
       - wget
       - which

@@ -92,8 +92,11 @@
       - perl-core
       - perl-devel
       - perl-ExtUtils-Embed
+      - pkgconfig(systemd)
       - redhat-rpm-config
       - rpm-build
+      - selinux-policy
+      - selinux-policy-devel
       - swig
       - wget
       - which
